@@ -1,0 +1,78 @@
+2026-06-07 20:20:25 | INFO     | app.core.application:25 | =======================================================
+2026-06-07 20:20:25 | INFO     | app.core.application:26 |   PadiScan API v2.0.0
+2026-06-07 20:20:25 | INFO     | app.core.application:27 |   Environment : development
+2026-06-07 20:20:25 | INFO     | app.core.application:28 |   Model path  : resnet50_5class.pth
+2026-06-07 20:20:25 | INFO     | app.core.application:29 | =======================================================
+2026-06-07 20:20:25 | ERROR    | app.services.model_service:95 | File model tidak ditemukan: 'resnet50_5class.pth'
+2026-06-07 20:20:25 | ERROR    | app.core.application:39 | ❌ Failed to load model: File model tidak ditemukan: 'resnet50_5class.pth'
+2026-06-07 20:21:57 | INFO     | app.core.application:46 | API shutting down...
+2026-06-07 20:22:06 | INFO     | app.core.application:25 | =======================================================
+2026-06-07 20:22:06 | INFO     | app.core.application:26 |   PadiScan API v2.0.0
+2026-06-07 20:22:06 | INFO     | app.core.application:27 |   Environment : development
+2026-06-07 20:22:06 | INFO     | app.core.application:28 |   Model path  : resnet50_5class.pth
+2026-06-07 20:22:06 | INFO     | app.core.application:29 | =======================================================
+2026-06-07 20:22:06 | INFO     | app.services.model_service:109 | Loading checkpoint: resnet50_5class.pth (94.4 MB)
+2026-06-07 20:22:06 | INFO     | app.services.model_service:119 |   Classes    : ['Bacterial_Blight', 'Blast', 'Brown_Spot', 'Tungro', 'Healthy']
+2026-06-07 20:22:06 | INFO     | app.services.model_service:120 |   N classes  : 5
+2026-06-07 20:22:06 | INFO     | app.services.model_service:121 |   Temperature: 1.0000
+2026-06-07 20:22:06 | INFO     | app.services.model_service:155 |   Metadata   : loaded from model_metadata.json
+2026-06-07 20:22:06 | SUCCESS  | app.services.model_service:157 | Model loaded and ready for inference!
+2026-06-07 20:22:06 | SUCCESS  | app.core.application:36 | ✅ Model loaded successfully!
+2026-06-07 23:47:31 | INFO     | app.core.application:46 | API shutting down...
+2026-06-07 23:47:57 | INFO     | app.core.application:25 | =======================================================
+2026-06-07 23:47:57 | INFO     | app.core.application:26 |   PadiScan API v2.0.0
+2026-06-07 23:47:57 | INFO     | app.core.application:27 |   Environment : development
+2026-06-07 23:47:57 | INFO     | app.core.application:28 |   Model path  : resnet50_5class.pth
+2026-06-07 23:47:57 | INFO     | app.core.application:29 | =======================================================
+2026-06-07 23:47:57 | INFO     | app.services.model_service:109 | Loading checkpoint: resnet50_5class.pth (94.4 MB)
+2026-06-07 23:47:58 | INFO     | app.services.model_service:119 |   Classes    : ['Bacterial_Blight', 'Blast', 'Brown_Spot', 'Tungro', 'Healthy']
+2026-06-07 23:47:58 | INFO     | app.services.model_service:120 |   N classes  : 5
+2026-06-07 23:47:58 | INFO     | app.services.model_service:121 |   Temperature: 1.0000
+2026-06-07 23:47:58 | INFO     | app.services.model_service:155 |   Metadata   : loaded from model_metadata.json
+2026-06-07 23:47:58 | SUCCESS  | app.services.model_service:157 | Model loaded and ready for inference!
+2026-06-07 23:47:58 | SUCCESS  | app.core.application:36 | ✅ Model loaded successfully!
+2026-06-08 00:19:57 | INFO     | app.core.application:46 | API shutting down...
+2026-06-09 09:17:10 | INFO     | app.core.application:25 | =======================================================
+2026-06-09 09:17:10 | INFO     | app.core.application:26 |   PadiScan API v2.0.0
+2026-06-09 09:17:10 | INFO     | app.core.application:27 |   Environment : development
+2026-06-09 09:17:10 | INFO     | app.core.application:28 |   Model path  : resnet50_5class.pth
+2026-06-09 09:17:10 | INFO     | app.core.application:29 | =======================================================
+2026-06-09 09:17:10 | INFO     | app.services.model_service:109 | Loading checkpoint: resnet50_5class.pth (94.4 MB)
+2026-06-09 09:17:11 | INFO     | app.services.model_service:119 |   Classes    : ['Bacterial_Blight', 'Blast', 'Brown_Spot', 'Tungro', 'Healthy']
+2026-06-09 09:17:11 | INFO     | app.services.model_service:120 |   N classes  : 5
+2026-06-09 09:17:11 | INFO     | app.services.model_service:121 |   Temperature: 1.0000
+2026-06-09 09:17:12 | INFO     | app.services.model_service:155 |   Metadata   : loaded from model_metadata.json
+2026-06-09 09:17:12 | SUCCESS  | app.services.model_service:157 | Model loaded and ready for inference!
+2026-06-09 09:17:12 | SUCCESS  | app.core.application:36 | ✅ Model loaded successfully!
+2026-06-09 20:02:59 | INFO     | app.api.v1.endpoints.predict:77 | Predict | 20260609130251_brownspot_orig_013.jpg | Brown_Spot (93.2%) | 1352.7ms
+2026-06-09 20:11:08 | INFO     | app.api.v1.endpoints.predict:77 | Predict | 20260609131106_BLAST1_008.jpg | Blast (89.5%) | 1296.5ms
+2026-06-09 20:11:27 | INFO     | app.api.v1.endpoints.predict:77 | Predict | 20260609131127_BLAST1_008.jpg | Blast (89.5%) | 385.7ms
+2026-06-09 20:12:17 | INFO     | app.api.v1.endpoints.predict:77 | Predict | 20260609131217_BACTERAILBLIGHT3_003.jpg | Bacterial_Blight (85.0%) | 327.6ms
+2026-06-09 20:22:46 | INFO     | app.api.v1.endpoints.predict:77 | Predict | 20260609132244_TUNGRO1_034.jpg | Tungro (93.0%) | 1178.3ms
+2026-06-10 11:16:34 | INFO     | app.core.application:46 | API shutting down...
+2026-06-10 11:23:33 | INFO     | app.core.application:25 | =======================================================
+2026-06-10 11:23:33 | INFO     | app.core.application:26 |   PadiScan API v2.0.0
+2026-06-10 11:23:33 | INFO     | app.core.application:27 |   Environment : development
+2026-06-10 11:23:33 | INFO     | app.core.application:28 |   Model path  : resnet50_5class.pth
+2026-06-10 11:23:33 | INFO     | app.core.application:29 | =======================================================
+2026-06-10 11:23:33 | INFO     | app.services.model_service:109 | Loading checkpoint: resnet50_5class.pth (94.4 MB)
+2026-06-10 11:23:33 | INFO     | app.services.model_service:119 |   Classes    : ['Bacterial_Blight', 'Blast', 'Brown_Spot', 'Tungro', 'Healthy']
+2026-06-10 11:23:33 | INFO     | app.services.model_service:120 |   N classes  : 5
+2026-06-10 11:23:33 | INFO     | app.services.model_service:121 |   Temperature: 1.0000
+2026-06-10 11:23:34 | INFO     | app.services.model_service:155 |   Metadata   : loaded from model_metadata.json
+2026-06-10 11:23:34 | SUCCESS  | app.services.model_service:157 | Model loaded and ready for inference!
+2026-06-10 11:23:34 | SUCCESS  | app.core.application:36 | ✅ Model loaded successfully!
+2026-06-10 11:26:55 | INFO     | app.core.application:46 | API shutting down...
+2026-06-10 19:39:52 | INFO     | app.core.application:25 | =======================================================
+2026-06-10 19:39:52 | INFO     | app.core.application:26 |   PadiScan API v2.0.0
+2026-06-10 19:39:52 | INFO     | app.core.application:27 |   Environment : development
+2026-06-10 19:39:52 | INFO     | app.core.application:28 |   Model path  : resnet50_5class.pth
+2026-06-10 19:39:52 | INFO     | app.core.application:29 | =======================================================
+2026-06-10 19:39:52 | INFO     | app.services.model_service:109 | Loading checkpoint: resnet50_5class.pth (94.4 MB)
+2026-06-10 19:39:52 | INFO     | app.services.model_service:119 |   Classes    : ['Bacterial_Blight', 'Blast', 'Brown_Spot', 'Tungro', 'Healthy']
+2026-06-10 19:39:52 | INFO     | app.services.model_service:120 |   N classes  : 5
+2026-06-10 19:39:52 | INFO     | app.services.model_service:121 |   Temperature: 1.0000
+2026-06-10 19:39:54 | INFO     | app.services.model_service:155 |   Metadata   : loaded from model_metadata.json
+2026-06-10 19:39:54 | SUCCESS  | app.services.model_service:157 | Model loaded and ready for inference!
+2026-06-10 19:39:54 | SUCCESS  | app.core.application:36 | ✅ Model loaded successfully!
+2026-06-11 10:06:45 | INFO     | app.core.application:46 | API shutting down...
